@@ -1,0 +1,5 @@
+Owner: tek, via the reviewer assigned to Kanban task t_b281c09e (in Review).
+Target: https://github.com/openmc-dev/openmc/pull/4255
+Local candidate: 4a18b2ec986df179b275d9e2e6a43b6cd60e2879, tree cd42762a1c935aa13eac5e73749be9b7f4fe2a0f.
+Why this checkout is retained and not pushed: Git conflict resolution and bundle restore passed; native regression, removal-control and adjacent tests have not run on permitted compute. The task explicitly holds the public PR head until that gate is met.
+Continue: re-pin the published PR and develop refs, then run the native checks on the exact candidate once an authorized runner is available. Use the durable bundle and verification notes attached to t_b281c09e; the checkout is not the only copy.
